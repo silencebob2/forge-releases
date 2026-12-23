@@ -1,3 +1,11 @@
+[COLOR dodgerblue][B]Version 0.2.14[/B][/COLOR]
+- Trakt: sign-in now uses Trakt's new address, required from February 1, 2027. Forge asks you to sign in again if your authorization stops working. Long lists load in full, and list search works again.
+- Debrid: fixed AllDebrid playback and cache checks, Real-Debrid errors when rate-limited, and TorBox pack downloads. Downloads keep their correct file type.
+- New setting: Keep Unverified Results (Verified First) keeps results the cache check couldn't confirm, marks them UNCHECKED and lists them last.
+- Playback: pressing Stop now cancels the next episode, autoplay still works when the search finishes late, and resume points are correct after skipping.
+- Fixed several scraping crashes, EasyNews search errors, and cache clearing that removed too much.
+
+
 [COLOR dodgerblue][B]Version 0.2.13[/B][/COLOR]
 - Fixed Trakt watched status: after Trakt's recent API change, only the first ~100 watched movies and shows were syncing — your full watched history now syncs again.
 - Restored watched flags, episode indicators, and Next Episodes for large libraries.
